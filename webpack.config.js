@@ -11,10 +11,11 @@ module.exports = {
 	},
 	resolve: {
 		alias: {
-			svelte: path.resolve('node_modules', 'svelte')
+			svelte: path.resolve('node_modules', 'svelte'),
+			'generator-function': path.resolve('node_modules', 'generator-function', 'index.js')
 		},
-		extensions: ['.mjs', '.js', '.svelte'],
-		mainFields: ['svelte', 'browser', 'module', 'main']
+		extensions: ['.js', '.svelte', '.mjs'],
+		mainFields: ['svelte', 'browser', 'main', 'module']
 	},
 	output: {
 		path: __dirname + '/public',
