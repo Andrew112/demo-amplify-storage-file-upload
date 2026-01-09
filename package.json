@@ -19,7 +19,8 @@
   },
   "scripts": {
     "build": "cross-env NODE_ENV=production webpack",
-    "start": "webpack-dev-server --content-base public"
+    "start": "webpack-dev-server --content-base public",
+    "postinstall": "node postinstall.js"
   },
   "dependencies": {
     "@aws-amplify/auth": "^3.4.6",
